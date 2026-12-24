@@ -29,7 +29,7 @@ Requirements are "this version or later". All are UEFI shell packages from Intel
 | 02.01.0011 | 04.01.04.339 | 2.42.d0b788a4 | 1.99 | 02.01.0010 / 04.01.04.339 / 2.37 / 1.98 | 29506 | **wanted** (archive index lists no zip) |
 | 02.01.0012 | 04.01.04.381 | 2.48.89b32e0d | 2.00 | 02.01.0011 / 04.01.04.339 / 2.42 / 1.99 | 29753 | **wanted** (archive index lists no zip) |
 | 02.01.0013 | 04.01.04.423 | 2.48.ce3e3bd2 | 2.01 | 02.01.0012 / 04.01.04.381 / 2.48 / 2.00 | 30174 | **wanted** (archive index lists no zip) |
-| 02.01.0014 | 04.01.04.505 | 2.86.2da97d3f | 2.02 | 02.01.0013 / 04.01.04.423 / 2.48.ce3e3bd2 / 2.01 | 669830 | [yes](https://web.archive.org/web/20220317100153id_/https://downloadmirror.intel.com/669830/S2600WFR_EFI_BIOSR02010014_ME04.01.04.505_BMC_2.86.2da97d3f_FRUSDR_2.02_PMEM1.02.00.5446.zip), not in the script yet: we have not checked the file |
+| 02.01.0014 | 04.01.04.505 | 2.86.2da97d3f | 2.02 | 02.01.0013 / 04.01.04.423 / 2.48.ce3e3bd2 / 2.01 | 669830 | yes |
 | 02.01.0015 | 04.01.04.601 | 2.88.6999d21a | 2.03 | 02.01.0014 / 04.01.04.505 / 2.86.2da97d3f / 2.02 | 728135 | **wanted** (archive index lists no usable zip) |
 | 02.01.0016 | 04.01.04.804 | 2.88.71773d70 | 2.04 | 02.01.0015 / 04.01.04.601 / 2.88.6999d21a / 2.03 | 774924 | [MiTAC](https://www.mitaccomputing.com/support/download-center/1807?version_id=5061) |
 | 02.01.0017 | 04.01.05.002 | 2.88.e172ff67 | 2.04 | 02.01.0016 / 04.01.04.804 / 2.88.71773d70 / 2.04 | 812650 | [MiTAC](https://www.mitaccomputing.com/support/download-center/1807), [Intel](https://www.intel.com/content/www/us/en/download/18911/intel-server-board-s2600wf-family-bios-and-firmware-update-package-for-uefi.html) |
@@ -43,7 +43,7 @@ Requirements are "this version or later". All are UEFI shell packages from Intel
 
 Needs bash, curl and sha1sum or shasum. `checksums.txt` also lists Intel's checksums for the packages still wanted, so you can test a copy from anywhere. **If the checksum does not match, do not use the file.**
 
-We found no published checksum for 00.01.0013 or 00.01.0015. Their values in `sources.txt` are from the archived files themselves, so they only prove you got the same files we did. The BMC image inside each one does match the checksum packed with it.
+We found no published checksum for 00.01.0013, 00.01.0015 or 02.01.0014. Their values in `sources.txt` are from the archived files themselves, so they only prove you got the same files we did. The BMC image inside each one does match the checksum packed with it.
 
 ## Before you flash
 
