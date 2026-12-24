@@ -10,6 +10,8 @@ Notes for owners of Intel Server Board S2600WF systems (S2600WFT, S2600WF0, S260
 
 ## Upgrade order
 
+**Is one-by-one really required?** Intel never says "install every version" in the readmes we read. Each readme says the installed versions "must meet" a minimum, and that otherwise you must first install an earlier package. For nearly every package that minimum is the release just before it, so together they make a chain. The exception we found is 00.01.0013, which accepts 00.01.0009, so 00.01.0012 can be skipped. Intel's later download pages say a direct jump "may fail". They do not say it always fails, and we have not tested one.
+
 Requirements are "this version or later". All are UEFI shell packages from Intel download 18911.
 
 | BIOS | ME | BMC | FRUSDR | Needs first (BIOS / ME / BMC / FRUSDR) | Intel ID | Saved copy |
@@ -19,7 +21,7 @@ Requirements are "this version or later". All are UEFI shell packages from Intel
 | 00.01.0012 (optional) | 04.00.04.294 | 1.43.33e8d6b4 | 1.43 | 00.01.0009 / 04.00.04.288 / 1.29 / 1.29 | 29016 | yes |
 | 00.01.0013 | 04.00.04.294 | 1.43.91f76955 | 1.43 | 00.01.0009 / 04.00.04.288 / 1.29 / 1.29 | 29015 | yes |
 | 00.01.0014 | 04.00.04.340 | 1.60.56383bef | 1.60 | 00.01.0013 / 04.00.04.294 / 1.43 / 1.43 | 28001 | yes |
-| 00.01.0015 | 04.00.04.340 | 1.74.ee39402a | 1.74 | 00.01.0014 / 04.00.04.340 / 1.60.56383bef / 1.60 | 29014 | [yes](https://web.archive.org/web/20190905001440id_/https://downloadmirror.intel.com/29014/eng/S2600WF_EFI_BIOSR0015_ME04.00.04.340.0_BMC1.74.ee39402a_FRUSDR_1.74.zip), not in the script yet: we have no checksum |
+| 00.01.0015 | 04.00.04.340 | 1.74.ee39402a | 1.74 | 00.01.0014 / 04.00.04.340 / 1.60.56383bef / 1.60 | 29014 | yes |
 | 00.01.0016 | 04.00.04.393 | 1.90.0cf6e935 | 1.90 | 00.01.0015 / 04.00.04.340 / 1.74 / 1.74 | 28555 | yes |
 | 02.01.0008 | 04.01.04.251 | 1.93.870cf4f0 | 1.93 | 00.01.0016 / 04.00.04.393 / 1.90 / 1.90 | 28695 | yes |
 | 02.01.0009 | 04.01.04.323 | 2.22.59c3b83a | 1.96 | 02.01.0008 / 04.01.04.251 / 1.93 / 1.93 | 29105 | yes |
@@ -41,7 +43,7 @@ Requirements are "this version or later". All are UEFI shell packages from Intel
 
 Needs bash, curl and sha1sum or shasum. `checksums.txt` also lists Intel's checksums for the packages still wanted, so you can test a copy from anywhere. **If the checksum does not match, do not use the file.**
 
-We found no published checksum for 00.01.0013. The value in `sources.txt` is from the archived file itself, so it only proves you got the same file we did. The BMC image inside does match the checksum packed with it.
+We found no published checksum for 00.01.0013 or 00.01.0015. Their values in `sources.txt` are from the archived files themselves, so they only prove you got the same files we did. The BMC image inside each one does match the checksum packed with it.
 
 ## Before you flash
 
