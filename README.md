@@ -25,16 +25,16 @@ Requirements are "this version or later". All are UEFI shell packages from Intel
 | 00.01.0016 | 04.00.04.393 | 1.90.0cf6e935 | 1.90 | 00.01.0015 / 04.00.04.340 / 1.74 / 1.74 | 28555 | yes |
 | 02.01.0008 | 04.01.04.251 | 1.93.870cf4f0 | 1.93 | 00.01.0016 / 04.00.04.393 / 1.90 / 1.90 | 28695 | yes |
 | 02.01.0009 | 04.01.04.323 | 2.22.59c3b83a | 1.96 | 02.01.0008 / 04.01.04.251 / 1.93 / 1.93 | 29105 | yes |
-| 02.01.0010 | 04.01.04.339 | 2.37.1f190479 | 1.98 | 02.01.0009 / 04.01.04.323 / 2.22 / 1.96 | 29341 | not confirmed |
+| 02.01.0010 | 04.01.04.339 | 2.37.1f190479 | 1.98 | 02.01.0009 / 04.01.04.323 / 2.22 / 1.96 | 29341 | **wanted** (archive index lists no usable zip) |
 | 02.01.0011 | 04.01.04.339 | 2.42.d0b788a4 | 1.99 | 02.01.0010 / 04.01.04.339 / 2.37 / 1.98 | 29506 | **wanted** (archive index lists no zip) |
 | 02.01.0012 | 04.01.04.381 | 2.48.89b32e0d | 2.00 | 02.01.0011 / 04.01.04.339 / 2.42 / 1.99 | 29753 | **wanted** (archive index lists no zip) |
 | 02.01.0013 | 04.01.04.423 | 2.48.ce3e3bd2 | 2.01 | 02.01.0012 / 04.01.04.381 / 2.48 / 2.00 | 30174 | **wanted** (archive index lists no zip) |
-| 02.01.0014 | 04.01.04.505? | 2.86.2da97d3f? | 2.02? | not known | 669830 | not confirmed |
-| 02.01.0015 | 04.01.04.601 | 2.88.6999d21a | 2.03 | 02.01.0014 / 04.01.04.505 / 2.86.2da97d3f / 2.02 | 728135 | not confirmed |
+| 02.01.0014 | 04.01.04.505 | 2.86.2da97d3f | 2.02 | 02.01.0013 / 04.01.04.423 / 2.48.ce3e3bd2 / 2.01 | 669830 | [yes](https://web.archive.org/web/20220317100153id_/https://downloadmirror.intel.com/669830/S2600WFR_EFI_BIOSR02010014_ME04.01.04.505_BMC_2.86.2da97d3f_FRUSDR_2.02_PMEM1.02.00.5446.zip), not in the script yet: we have not checked the file |
+| 02.01.0015 | 04.01.04.601 | 2.88.6999d21a | 2.03 | 02.01.0014 / 04.01.04.505 / 2.86.2da97d3f / 2.02 | 728135 | **wanted** (archive index lists no usable zip) |
 | 02.01.0016 | 04.01.04.804 | 2.88.71773d70 | 2.04 | 02.01.0015 / 04.01.04.601 / 2.88.6999d21a / 2.03 | 774924 | [MiTAC](https://www.mitaccomputing.com/support/download-center/1807?version_id=5061) |
 | 02.01.0017 | 04.01.05.002 | 2.88.e172ff67 | 2.04 | 02.01.0016 / 04.01.04.804 / 2.88.71773d70 / 2.04 | 812650 | [MiTAC](https://www.mitaccomputing.com/support/download-center/1807), [Intel](https://www.intel.com/content/www/us/en/download/18911/intel-server-board-s2600wf-family-bios-and-firmware-update-package-for-uefi.html) |
 
-`?` means the value comes from the next package's requirements. "Not confirmed" means the archive's index has not given us a clear answer, so a copy may still exist.
+`?` means the value comes from the next package's requirements. Archive results are from 2026-12-24.
 
 ## Get the files
 
@@ -70,7 +70,7 @@ We found no published checksum for 00.01.0013 or 00.01.0015. Their values in `so
 
 ## Help wanted
 
-Please open an issue if you have a link to an official copy or page for 00.01.0004 or 02.01.0010 to 02.01.0015, or if you have completed this upgrade. We also want to know how a board below 00.01.0009's minimum (for example BIOS 0X.01.0007, BMC 1.01, ME 04.00.03.202) can take its first step.
+Please open an issue if you have a link to an official copy or page for 00.01.0004 or 02.01.0010 to 02.01.0013 or 02.01.0015, or if you have completed this upgrade. We also want to know how a board below 00.01.0009's minimum (for example BIOS 0X.01.0007, BMC 1.01, ME 04.00.03.202) can take its first step.
 
 Please do not attach firmware files.
 
